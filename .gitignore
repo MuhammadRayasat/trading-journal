@@ -5,3 +5,12 @@ node_modules
 out
 *.log
 .DS_Store
+
+# Credential files
+.env.*
+!.env.example
+credentials.json
+service-account*.json
+*.key
+*.pem
+secrets.*
